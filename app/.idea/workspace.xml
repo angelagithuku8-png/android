@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e3e330e0-61dc-4859-aa83-564fa993e55b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/data/AuthViewModel.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/models/UserModels.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/navigation/AppNavHost.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/navigation/Routes.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/screens/products/addproduct.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/samuel/screens/splashscreen/splashscreen.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/samuel/firstapp/MainActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/samuel/firstapp/MainActivity.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/samuel/screens/dashboard/dashboard.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/samuel/screens/dashboard/dashboard.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/samuel/screens/login/login.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/samuel/screens/login/login.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/samuel/screens/register/register.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/samuel/screens/register/register.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/../build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../gradle/libs.versions.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3CIlBoHxQunMnrmB6KLH3AReEH1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "android.gradle.sync.needed": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/emobilis/Desktop/angela/firefoxapp"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e3e330e0-61dc-4859-aa83-564fa993e55b" name="Changes" comment="" />
+      <created>1776080832810</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776080832810</updated>
+    </task>
+    <servers />
+  </component>
+</project>

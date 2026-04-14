@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Lock
@@ -16,6 +17,7 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -30,10 +32,13 @@ import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.rememberNavController
+import com.samuel.navigation.ROUTE_LOGIN
 
 
 @Composable
-fun RegisterScreen(){
+fun RegisterScreen(navController: NavHostController){
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -67,8 +72,8 @@ fun RegisterScreen(){
                     imageVector = Icons.Default.Person,
                     contentDescription = "person icon"
                 )
-            },
-            modifier = Modifier.fillMaxSize(),
+            }
+
 
         )
         OutlinedTextField(
@@ -110,17 +115,26 @@ fun RegisterScreen(){
         )
         Spacer(modifier = Modifier.height(24.dp))
 
-        Button(
+
+
+        TextButton(
             onClick = {/* TODO: Handle login */},
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier.size(100.dp),
             colors = ButtonDefaults.buttonColors(containerColor = Color.Black)
         ) {
-            Text("Register", color = Color.Black)
+            Text("Register", color = Color.Blue)
+
         }
+        TextButton(onClick ={navController.navigate(ROUTE_LOGIN)}) {
+            Text("Already have an account?login",
+                color = Color.Blue,
+                fontFamily = FontFamily.Serif)
+        }
+
     }
 }
 @Preview(showBackground = true)
 @Composable
 fun registerpreview(){
-    RegisterScreen()
+    RegisterScreen(rememberNavController())
 }

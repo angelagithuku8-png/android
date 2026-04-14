@@ -2,6 +2,7 @@ package com.samuel.screens.Homescreen
 
 import android.icu.text.CaseMap
 import android.text.style.BackgroundColorSpan
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -17,10 +18,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun HomeCard(title: String,background: Color ){
+fun HomeCard(title: String,background: Color,onclick:() ){
     Card(modifier = Modifier
         .size(150.dp)
-        .padding(8.dp),
+        .padding(8.dp)
+        .clickable(onClick = {}),
         colors = CardDefaults.cardColors(
             containerColor = background
         ),

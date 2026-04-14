@@ -22,15 +22,24 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.rememberNavController
+import com.samuel.data.AuthViewModel
 import com.samuel.screens.Homescreen.HomeCard
 
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DashboardScreen() {
+fun DashboardScreen(navController: NavHostController, it: String) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -108,7 +117,7 @@ fun DashboardScreen() {
             .fillMaxSize()
         ){
             Row() {
-            HomeCard(title = "ADD Product", background = Color.Blue)
+            HomeCard(title = "ADD Product", background = Color.Blue, onclick = {navController})
 
             HomeCard(title = "Update Product",background=Color.Magenta)}
 
@@ -117,10 +126,19 @@ fun DashboardScreen() {
         }
 
         }
+    val context = LocalContext.current
+    val myauth = AuthViewModel(navController.context)
+    var username by remember { mutableStateOf("loading...") }
+    LaunchedEffect(Unit) {
+        myauth.getCurrentUserName{
+            username= it
+        }
+    }
+    Text(text = "Welcome $username")
 
 }
 @Preview(showBackground = true)
 @Composable
 fun dashboardpreview(){
-    DashboardScreen()
+    DashboardScreen(rememberNavController())
 }

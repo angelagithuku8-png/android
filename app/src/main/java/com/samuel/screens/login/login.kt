@@ -35,6 +35,9 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.navigation.NavController
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.rememberNavController
 
 
 import java.nio.file.WatchEvent
@@ -42,9 +45,10 @@ import java.nio.file.WatchEvent
 
 
 @Composable
-fun LoginScreen(){
+fun LoginScreen(navController: NavHostController){
     Column(
-        modifier = Modifier.fillMaxSize()
+        modifier = Modifier
+            .fillMaxSize()
             .background(color = Color.White)
             .padding(20.dp)
     ) {
@@ -88,13 +92,14 @@ fun LoginScreen(){
         OutlinedTextField(
             value = password,
             onValueChange ={password=it},
+            label = {Text("PASSWORD")},
             leadingIcon = {
                 Icon(
                     imageVector = Icons.Default.Lock,
                     contentDescription = "password icon"
                 )
             },
-            modifier = Modifier.fillMaxSize(),
+
             singleLine = true,
             visualTransformation = PasswordVisualTransformation()
         )
@@ -103,18 +108,20 @@ fun LoginScreen(){
 
         Button(
             onClick = {/* TODO: Handle login */},
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier.size(150.dp),
             colors = ButtonDefaults.buttonColors(containerColor = Color.Black)
         ) {
-            Text("Login", color = Color.Black)
+            Text("Login", color = Color.White)
         }
+
         Button(
             onClick = {/* TODO: Handle login*/},
-            modifier = Modifier.fillMaxSize(),
-            colors = ButtonDefaults.buttonColors(containerColor = Color.Black)
+            modifier = Modifier.size(150.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = Color.Blue)
 
         ) {
-            Text("password", color = Color.Black)
+            Text("password", color = Color.White)
+
         }
 
 
@@ -125,5 +132,5 @@ fun LoginScreen(){
 @Preview(showBackground = true)
 @Composable
 fun loginscreenpreview(){
-    LoginScreen()
+    LoginScreen(rememberNavController())
 }

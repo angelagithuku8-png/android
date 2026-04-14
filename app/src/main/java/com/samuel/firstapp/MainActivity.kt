@@ -22,6 +22,7 @@ import androidx.compose.ui.unit.sp
 import com.samuel.firstapp.ui.theme.FirstappTheme
 import org.intellij.lang.annotations.JdkConstants
 import androidx.compose.foundation.layout.Column
+import com.samuel.navigation.AppNavHost
 import com.samuel.screens.demo.boxscreenpreview
 import com.samuel.screens.demo.firstscreen
 import com.samuel.screens.login.LoginScreen
@@ -34,7 +35,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            registerpreview()
+            AppNavHost()
         }
     }
 }

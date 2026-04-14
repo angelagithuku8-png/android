@@ -51,7 +51,6 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     implementation(libs.firebase.auth)
     implementation(libs.firebase.database)
-    implementation(libs.androidx.navigation.runtime.ktx)
     implementation(libs.firebase.firestore)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
@@ -64,4 +63,10 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.9.7")
     //coil
     implementation("io.coil-kt:coil-compose:2.4.8")
+    //cloudinary
+    implementation("com.cloudinary-cloudinary-android:1.1.1")
+    //retrofit
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    implementation("com.squareup.okhttp3:loggin-interceptor:4.11.0")
 }
